@@ -1,0 +1,267 @@
+{
+  "ExponentFive": {
+    "file": "source/ExponentFive.lean",
+    "sha256": "aba99d5111d389c66abe925723475e38e9743b09044002f6145a8e279546ac76",
+    "upstream": false
+  },
+  "FiveArith": {
+    "file": "source/FiveArith.lean",
+    "sha256": "81f9685db396424c0bd8ac6f94169ab7d1559d541d350023bd454ed2f744adad",
+    "upstream": false
+  },
+  "FiveClosure": {
+    "file": "source/FiveClosure.lean",
+    "sha256": "7d0277f20627c0cd1f5850df0c8b978ffb60458407a71d282ce62c059eae3a55",
+    "upstream": false
+  },
+  "FiveFixed1": {
+    "file": "source/FiveFixed1.lean",
+    "sha256": "eea36ecfec886d7bf55e116b0cf802dd5f2dcbb8a7d6a72615b5543eb1c578af",
+    "upstream": false
+  },
+  "FiveFixed1Batches.Part0000": {
+    "file": "source/FiveFixed1Batches/Part0000.lean",
+    "sha256": "b53d142ed7abacb40c4dbcb6a2b0eff130c128da2b88a37d59113276c66dd383",
+    "upstream": false
+  },
+  "FiveFixed1Batches.Proof000": {
+    "file": "source/FiveFixed1Batches/Proof000.lean",
+    "sha256": "11aed1e0af9ee16bc3fd467f719f815dc245e2f44d9ea6c04850e87dc03c2705",
+    "upstream": false
+  },
+  "FiveFixed1Batches.Result": {
+    "file": "source/FiveFixed1Batches/Result.lean",
+    "sha256": "4af200cfbcd56e013a16c4f61b5b4cc8b002e2b74594b8476a8851d3572af8e4",
+    "upstream": false
+  },
+  "FiveFixed2": {
+    "file": "source/FiveFixed2.lean",
+    "sha256": "5914eccbce04364a8ffb721a39f34c04762c1497eb079fc79461dd9608cf704d",
+    "upstream": false
+  },
+  "FiveFixed2Batches.Part0000": {
+    "file": "source/FiveFixed2Batches/Part0000.lean",
+    "sha256": "4d98377af94e38f18180b444353d7f8814a2494cd8d91793eb4509d9596614cd",
+    "upstream": false
+  },
+  "FiveFixed2Batches.Part0001": {
+    "file": "source/FiveFixed2Batches/Part0001.lean",
+    "sha256": "6fbb0cf25a6b6699ef3ee58ee95032a6b5ba58e98c054f47df961225177f4afa",
+    "upstream": false
+  },
+  "FiveFixed2Batches.Proof000": {
+    "file": "source/FiveFixed2Batches/Proof000.lean",
+    "sha256": "73924baeaff6ac7a195337d65e24fd3b9e531ad9a217811e95129eaf6a6e079b",
+    "upstream": false
+  },
+  "FiveFixed2Batches.Result": {
+    "file": "source/FiveFixed2Batches/Result.lean",
+    "sha256": "f99d2fef443ad4ba8e49310dc4899d17c181f2bdde506fc2d45932d9bfc7433e",
+    "upstream": false
+  },
+  "FiveFixed3": {
+    "file": "source/FiveFixed3.lean",
+    "sha256": "d9d8316aa621a78f2ba2332be5477c515fd08bc18d459ad5074af8afe0adad76",
+    "upstream": false
+  },
+  "FiveFixed3Batches.Part0000": {
+    "file": "source/FiveFixed3Batches/Part0000.lean",
+    "sha256": "cffde40e6ac554d0a04a703eab4cb3aeb8477a11ab72baad72e280d80e7d6234",
+    "upstream": false
+  },
+  "FiveFixed3Batches.Part0001": {
+    "file": "source/FiveFixed3Batches/Part0001.lean",
+    "sha256": "5b3acb7727a7bf7be5e2d8434d8c603e07525b98bcd67a3c4193bed53cc7dcca",
+    "upstream": false
+  },
+  "FiveFixed3Batches.Part0002": {
+    "file": "source/FiveFixed3Batches/Part0002.lean",
+    "sha256": "a1351e6f967b7c026fedf5e49f296a89f4011dc019f9a8cba0ef3173ba098da8",
+    "upstream": false
+  },
+  "FiveFixed3Batches.Proof000": {
+    "file": "source/FiveFixed3Batches/Proof000.lean",
+    "sha256": "859e6ebe8b0409af57fc9f9f09b135b7819871fd6f529268f8422314ab540a3c",
+    "upstream": false
+  },
+  "FiveFixed3Batches.Result": {
+    "file": "source/FiveFixed3Batches/Result.lean",
+    "sha256": "bac75675a63a43bee68c62e881a94a0538a7bf9f6adf3fe993f5adcd0728447c",
+    "upstream": false
+  },
+  "FiveHigh": {
+    "file": "source/FiveHigh.lean",
+    "sha256": "ea1361c59d7f437a873e76fa04717facb410f7af9730f11cc5feb6bde6bb89ad",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0000": {
+    "file": "source/FiveHighBatches/Part0000.lean",
+    "sha256": "9ac871aa6cbe461ab0e105a84177ca761221af0bf7184f457b327a9a581aac34",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0001": {
+    "file": "source/FiveHighBatches/Part0001.lean",
+    "sha256": "9dceabc98b97f46b85b51b23ad1e66748fea92ed85f8fdd7758a8679b0745662",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0002": {
+    "file": "source/FiveHighBatches/Part0002.lean",
+    "sha256": "e02da2b7c43a50629506dcbbccd902edca5a52446929e018713a3e8313af89f9",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0003": {
+    "file": "source/FiveHighBatches/Part0003.lean",
+    "sha256": "fc2d568bfbbd8551de0c1c5d26f555f55c38777f166cd058ddf35565ffc1efc3",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0004": {
+    "file": "source/FiveHighBatches/Part0004.lean",
+    "sha256": "7634697fc0f3181ecfe090e2eac4a97776ad1edf57a1a49f167d80909fbbe279",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0005": {
+    "file": "source/FiveHighBatches/Part0005.lean",
+    "sha256": "6aade763187e9d40f4fd516af499aed867371791f5cd61dd4676d2ba2f5b39d9",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0006": {
+    "file": "source/FiveHighBatches/Part0006.lean",
+    "sha256": "944008fe4c4bd37114c0e44c13a92d1ab1f4766b103ff908a2db27aaabb565bc",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0007": {
+    "file": "source/FiveHighBatches/Part0007.lean",
+    "sha256": "5994b4abc0b014d38c446785cbbbab16dc4653a6deea1cc0da9649e99ee46c1b",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0008": {
+    "file": "source/FiveHighBatches/Part0008.lean",
+    "sha256": "87ac56234fe4e56f93faa1161f0577c1dded08d3ddbd8827081191f6c1dd5357",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0009": {
+    "file": "source/FiveHighBatches/Part0009.lean",
+    "sha256": "fab418ab07c5d6696fc29258dff0eb9e1e9093941037049bc5504053dd3630f4",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0010": {
+    "file": "source/FiveHighBatches/Part0010.lean",
+    "sha256": "43cd8ea3b62faf7a755f0d79db868b78158a6854542355b7e091e08f93b2149c",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0011": {
+    "file": "source/FiveHighBatches/Part0011.lean",
+    "sha256": "f9631ba7b32b61796615fc41b2e573f6acb4382302fd52523cc5fec52ce136b5",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0012": {
+    "file": "source/FiveHighBatches/Part0012.lean",
+    "sha256": "46afeb71778475e3afa4f338d99d2d53c830621d4cde98f7253921cb6f95bfed",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0013": {
+    "file": "source/FiveHighBatches/Part0013.lean",
+    "sha256": "7980e8c4cb00b2549c988d32cf880351d3d344542f1cf530436cacb8f7677f48",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0014": {
+    "file": "source/FiveHighBatches/Part0014.lean",
+    "sha256": "2b72bdfdebbf63f4c6fa2eb5c040d26bcaa0c264dd34857bb6c5fb107ca2a3b5",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0015": {
+    "file": "source/FiveHighBatches/Part0015.lean",
+    "sha256": "da72319261aae3b7e4f7a938fcbb5b510f7bf8457969b02ac3fbda17d7fc5e30",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0016": {
+    "file": "source/FiveHighBatches/Part0016.lean",
+    "sha256": "25598cda274b7837205620769f28ace3018b2fdb0e139223ae88784dcf059f2d",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0017": {
+    "file": "source/FiveHighBatches/Part0017.lean",
+    "sha256": "503f5fbf17920b10c62fb9cfa621043c1993005d0673f091c437d218a4f93a79",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0018": {
+    "file": "source/FiveHighBatches/Part0018.lean",
+    "sha256": "f9840d343ffb120d7a7aca07c32e27103165cce3d4066b84d2e7fa0e24f97ee0",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0019": {
+    "file": "source/FiveHighBatches/Part0019.lean",
+    "sha256": "f73b6c87e127ebce98f7866b75c2f358af592e58ecbf092e8496ee29766d194c",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0020": {
+    "file": "source/FiveHighBatches/Part0020.lean",
+    "sha256": "449afdc392434ec7c587dc5fb6794aaa86ee63533b5e5242d298b07668195b31",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0021": {
+    "file": "source/FiveHighBatches/Part0021.lean",
+    "sha256": "8ce4e3a4880f940f8d34fbe2a79ad365e5f534b486447aa89a433a6ad807a6a4",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0022": {
+    "file": "source/FiveHighBatches/Part0022.lean",
+    "sha256": "5c8731b9c12ded3111dabd887119351f90ac72b0f92a8702182f8925a4bbd8b2",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0023": {
+    "file": "source/FiveHighBatches/Part0023.lean",
+    "sha256": "7325f04dd296b738b6f39d63440c541ed97ab8618452bf665aae04da16eb0d38",
+    "upstream": false
+  },
+  "FiveHighBatches.Part0024": {
+    "file": "source/FiveHighBatches/Part0024.lean",
+    "sha256": "7b0b848d6db518b743f88bd95f3f822fadf7251df0be08aaa0f3f4da4b36fb63",
+    "upstream": false
+  },
+  "FiveHighBatches.Proof000": {
+    "file": "source/FiveHighBatches/Proof000.lean",
+    "sha256": "19a4b99d8b2ddbbbf97b4310f96a52d41517f34fed18853dd069cd60468845fb",
+    "upstream": false
+  },
+  "FiveHighBatches.Result": {
+    "file": "source/FiveHighBatches/Result.lean",
+    "sha256": "b45e16d1e1d1a2c765a18ccfca6d6067246260f50ee2ccbdf5a70695e7245b9f",
+    "upstream": false
+  },
+  "FivePartition": {
+    "file": "source/FivePartition.lean",
+    "sha256": "027fdab3c199d786170f34b9ca3fc0dc610e570cbd5fb7c8df81d5671cb7cea3",
+    "upstream": false
+  },
+  "FiveSmall": {
+    "file": "source/FiveSmall.lean",
+    "sha256": "799cbeb043d148195428b21d2f001bc7ba5c57b05410e4a68115c08a5475034b",
+    "upstream": false
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1": {
+    "file": "source/OMAReductions/R_Erdos1052_erdos_1052_R1.lean",
+    "sha256": "d32512613466869404a92c13482c3df7e30637e52f843218c38d5f8631c901d0",
+    "upstream": false
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1": {
+    "file": "source/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1.lean",
+    "sha256": "7c7d824d3e16d1aabfba8378f1c9ad49c91321e5cdfcf2f92221226ff99aac9a",
+    "upstream": false
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1": {
+    "file": "source/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1.lean",
+    "sha256": "6e641f7ea1c14b4936014ba3273024c044e5ba56d3abe0eff90f729e6b4518ef",
+    "upstream": false
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1": {
+    "file": "source/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1.lean",
+    "sha256": "db938a8f01a743c26d9bce37f2dcc9348366e2a905f53cf64882f02231c98716",
+    "upstream": false
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H1_R1": {
+    "file": "source/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H1_R1.lean",
+    "sha256": "1818609375f252a5148721bdb6be1f83287c55608cf6b1655c866fd2db8cd60e",
+    "upstream": false
+  }
+}

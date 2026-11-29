@@ -2,9 +2,11 @@
 
 A unitary perfect number cannot have 3 as its only repeated odd prime with exponent five. These integer certificates cover every exponent of two and allow arbitrarily many other primes of unbounded size. The original finiteness question remains open. [Erdős problem 1052](https://www.erdosproblems.com/1052)
 
+The complete family exclusion has also been checked end to end by the Lean kernel. The separate unrestricted gap at exponent 118 was checked by integer arithmetic in Python. [Lean source and build instructions](../exponent-five-lean)
+
 ## Verification
 
-Run `python3 verify.py` with standard Python. It checks 4,488 recursive primality certificates, 255 small exponents, forced divisors at eight Fermat levels, and five finite search trees with 20,204 nodes in total. Run `python3 verify.py --unrestricted` to also check the separate 647,362-node certificate. This larger result gives a short proof of the exclusion and a stronger inequality for abstract sets of primes. A rejected composite always has a checked divisor or a failed Fermat congruence. No primality assumption rests on a probable-prime test.
+Run `python3 verify.py` with standard Python. It checks 4,488 recursive primality certificates, 255 small exponents, forced divisors at eight Fermat levels, and five finite search trees with 20,204 nodes in total. Run `python3 verify.py --unrestricted` to also check the separate 647,362-node certificate. This larger result gives a short proof of the exclusion and a stronger inequality for abstract sets of primes. A rejected composite always has a checked divisor or a failed Fermat congruence. Candidates without an explicit witness remain in the search tree.
 
 ## The unrestricted certificate
 
