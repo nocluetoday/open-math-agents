@@ -1,0 +1,42 @@
+{
+  "fixed-1": {
+    "nodes": 25227,
+    "sharp_nodes": 25227,
+    "max_cutoff_bits": 55,
+    "max_support_length": 40,
+    "min_exponent": 100,
+    "sha256": "4edea1de207948ed60185a359bebf0253d6724576e799f296ab4e416de129af7"
+  },
+  "fixed-2": {
+    "nodes": 75279,
+    "sharp_nodes": 75279,
+    "max_cutoff_bits": 57,
+    "max_support_length": 44,
+    "min_exponent": 105,
+    "sha256": "0be8549554d7d595fd972ac7e97689701ecb4a6d6979e0cdcfe30cd88950dc4d"
+  },
+  "fixed-3": {
+    "nodes": 105854,
+    "sharp_nodes": 105853,
+    "max_cutoff_bits": 55,
+    "max_support_length": 45,
+    "min_exponent": 112,
+    "sha256": "e779f55e2d7018bbb21be2e4989a95430c9756f2a08b3105af05b6290856bd67"
+  },
+  "fixed-4": {
+    "nodes": 3,
+    "sharp_nodes": 3,
+    "max_cutoff_bits": 6,
+    "max_support_length": 11,
+    "min_exponent": 6,
+    "sha256": "1900bc7eff7a1357b2ee4243fdf75b74e402887026ddeac40c0f8b3d855c6971"
+  },
+  "high-1024": {
+    "nodes": 1283896,
+    "sharp_nodes": 1283895,
+    "max_cutoff_bits": 68,
+    "max_support_length": 53,
+    "min_exponent": 137,
+    "sha256": "0c97b19d285117de97e6305946a1f9880307fb7b3397f3b3fb876c70f09f07f2"
+  }
+}
